@@ -2,6 +2,7 @@
 """Check one IP, or a list of IPs, on the AbuseIPDB API v2.
 
 Derived from AbuseIPDBChecker by Subhash Popuri (MIT, 2019).
+Copyright (c) 2026 Christopher Urias. See LICENSE.
 The API key is read from the ABUSEIPDB_API_KEY environment variable or --key.
 Do not put the key in this file.
 """

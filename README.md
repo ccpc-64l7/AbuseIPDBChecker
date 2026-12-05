@@ -2,7 +2,7 @@
 
 Python 3 client for the [AbuseIPDB API v2 check endpoint](https://docs.abuseipdb.com/). It looks up one public IP, or a text file with one IP per line.
 
-This repository is a fork of [pbssubhash/AbuseIPDBChecker](https://github.com/pbssubhash/AbuseIPDBChecker). The original work is MIT, copyright 2019 Subhash Popuri. See [LICENSE](LICENSE).
+This repository is a fork of [pbssubhash/AbuseIPDBChecker](https://github.com/pbssubhash/AbuseIPDBChecker). It stays MIT. Copyright 2019 Subhash Popuri, and copyright 2026 Christopher Urias for this version. See [LICENSE](LICENSE).
 
 The API key is not stored in the script. Set it in the environment:
 
